@@ -438,7 +438,7 @@ def _final_validate_source(config: ConfigType) -> None:
             "The microphone used by the sendspin source must have a fixed sample rate",
             path=[CONF_SOURCE, CONF_MICROPHONE],
         )
-        if (
+    if (
         source[CONF_CODEC] == CODEC_FORMAT_OPUS
         and sample_rate != OPUS_SAMPLE_RATE
     ):
